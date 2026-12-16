@@ -1,0 +1,13 @@
+Retailer,Campaign,Customers,Conversion (%),Conversion Lift (pp),GTV per Customer ($),Incremental GTV per Customer ($),Incremental Contribution per Customer ($),Incentive Cost ($),GTV CI Lower ($),GTV CI Upper ($),P-value,Significant
+Fresh Basket,$10 Offer,410,33.4146,13.9024,20.9719,8.3983,-1.4938,1370,4.3549,12.4417,0.0001,True
+Fresh Basket,$5 Offer,410,26.5854,7.0732,16.9279,4.3543,-0.3713,545,0.418,8.2906,0.0302,True
+Fresh Basket,Control,410,19.5122,0.0,12.5736,0.0,0.0,0,,,,False
+Fresh Basket,Reminder,410,20.9756,1.4634,13.663,1.0894,0.2397,0,-2.7604,4.9392,0.5787,False
+Green Valley,$10 Offer,1669,31.9952,13.1329,27.1906,11.4265,-0.3429,5340,8.8712,13.9818,0.0,True
+Green Valley,$5 Offer,1670,27.4251,8.5629,23.6981,7.934,0.6122,2290,5.4245,10.4435,0.0,True
+Green Valley,Control,1670,18.8623,0.0,15.7641,0.0,0.0,0,,,,False
+Green Valley,Reminder,1670,23.9521,5.0898,20.5203,4.7562,1.1891,0,2.3185,7.194,0.0001,True
+Market Central,$10 Offer,4147,32.9154,15.5293,32.8395,15.7228,1.1109,13650,13.8498,17.5958,0.0,True
+Market Central,$5 Offer,4147,27.5621,10.176,27.6843,10.5675,1.5808,5715,8.747,12.3881,0.0,True
+Market Central,Control,4147,17.3861,0.0,17.1167,0.0,0.0,0,,,,False
+Market Central,Reminder,4147,20.7861,3.4,20.7948,3.678,1.0299,0,1.9598,5.3962,0.0,True

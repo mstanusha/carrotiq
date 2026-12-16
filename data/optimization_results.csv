@@ -1,0 +1,16 @@
+Retailer,Strategy,Customers,Incremental GTV ($),Incentive Cost ($),Incremental Contribution ($)
+Fresh Basket,No Action,1640,0.0,0.0,0.0
+Fresh Basket,Reminder,1640,3158.01,0.0,694.76
+Fresh Basket,$5 Offer,1640,9298.66,2234.32,-188.62
+Fresh Basket,$10 Offer,1640,14795.99,5328.49,-2073.37
+Fresh Basket,Personalized,1640,4679.26,267.75,761.69
+Green Valley,No Action,6679,0.0,0.0,0.0
+Green Valley,Reminder,6679,17049.89,0.0,4262.47
+Green Valley,$5 Offer,6679,50145.35,9222.35,3313.99
+Green Valley,$10 Offer,6679,79786.71,21929.73,-1983.05
+Green Valley,Personalized,6679,36971.77,3690.22,5552.72
+Market Central,No Action,16588,0.0,0.0,0.0
+Market Central,Reminder,16588,49804.05,0.0,13945.13
+Market Central,$5 Offer,16588,146335.19,22753.94,18219.91
+Market Central,$10 Offer,16588,232824.41,54142.81,11048.03
+Market Central,Personalized,16588,146096.22,18682.17,22224.78
