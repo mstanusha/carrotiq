@@ -1,4 +1,5 @@
 # 🥕 CarrotIQ — Retailer Campaign Optimizer
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://carrotiq.streamlit.app)
 
 A product exploration inspired by Instacart's Retailer Growth Platform.
 
